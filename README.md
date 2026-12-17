@@ -37,7 +37,7 @@ flowchart LR
 1. **Google Sheet + Apps Script**
    - สร้างโปรเจกต์ Apps Script แล้ววางโค้ดจาก [`apps-script/Code.gs`](apps-script/Code.gs) แก้ `SPREADSHEET_ID` เป็น ID ของชีต
    - Deploy → การทำให้ใช้งานได้รายการใหม่ → เว็บแอป · เรียกใช้ในฐานะ: ฉัน · ผู้มีสิทธิ์เข้าถึง: ทุกคน
-   - ก๊อป URL ที่ลงท้ายด้วย `/exec` · ทดสอบโดยเปิด `<URL>?temperature=25&humidity=60` ในเบราว์เซอร์ ต้องขึ้น `OK: ...` และมีแถวใหม่ในชีต
+   - ก๊อป URL ที่ลงท้ายด้วย `/exec` · ทดสอบโดยเปิด `<URL>?temperature=25&humidity=60` ในเบราว์เซอร์ ต้องขึ้น `OK: ...` และมีแถวใหม่ในชีต (ถ้าไม่ใส่ค่า หรือค่าไม่ใช่ตัวเลข/เกินช่วงของ DHT22 จะขึ้น `ERROR: ...` และไม่เพิ่มแถว)
 2. **ESP32**
    - Arduino IDE: ติดตั้งบอร์ด ESP32 และไลบรารี "DHT sensor library" (Adafruit)
    - ก๊อป `esp32_dht22_gsheet/secrets.example.h` เป็น `secrets.h` แล้วใส่ชื่อ WiFi รหัส และ URL `/exec`
